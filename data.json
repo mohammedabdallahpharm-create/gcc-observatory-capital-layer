@@ -1,0 +1,202 @@
+[
+  {
+    "f": "ADQ (Abu Dhabi)",
+    "t": "PureHealth",
+    "c": "UAE",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "ADQ became PureHealth's largest shareholder when SEHA and Daman were consolidated into PureHealth (Jan 2022). Other named holders: Alpha Dhabi, IHC, AH Capital, Ataa.",
+    "s": "PureHealth / ADQ announcement summary",
+    "u": "https://www.adsmehub.ae/en/explore/post-details/adq-to-create-the-uaes-largest-healthcare-platform"
+  },
+  {
+    "f": "PureHealth",
+    "t": "Daman + SEHA",
+    "c": "UAE",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Daman (health insurer) and SEHA (public provider) sit inside one group \u2014 payer and provider under shared Abu Dhabi-linked ownership.",
+    "s": "PureHealth",
+    "u": "https://purehealth.ae/purehealths-cofounder-group-coo-reveals-its-plans-to-increase-lifespans/"
+  },
+  {
+    "f": "ADQ",
+    "t": "Munich Re stake in Daman",
+    "c": "UAE",
+    "k": "Reinsurance",
+    "e": "ANNOUNCED",
+    "d": "ADQ agreed to acquire Munich Re's remaining 20% of Daman (Oct 2021); Munich Re was to continue as Daman's reinsurer. Ownership exited, reinsurance link stayed.",
+    "s": "Emirates News Agency (WAM)",
+    "u": "https://www.wam.ae/en/article/hszrdadq-adq-acquires-remaining-shares-daman"
+  },
+  {
+    "f": "PureHealth (UAE)",
+    "t": "Circle Health Group (UK)",
+    "c": "UK",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Completed acquisition of the UK's largest private hospital group for AED 4.41bn ($1.2bn), bought from US-based Centene.",
+    "s": "PureHealth",
+    "u": "https://purehealth.ae/purehealth-completes-acquisition-of-uks-largest-private-healthcare-group/"
+  },
+  {
+    "f": "PureHealth (UAE)",
+    "t": "Ardent Health (USA)",
+    "c": "USA",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "26.05% stake acquired May 2023 for $500m; diluted to 21.63% after Ardent's July 2024 NYSE IPO.",
+    "s": "PureHealth earnings release",
+    "u": "https://purehealth.ae/wp-content/uploads/2024/10/20240930-PureHealth-Earnings-Release-EN.pdf"
+  },
+  {
+    "f": "Mubadala + G42",
+    "t": "M42",
+    "c": "UAE",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "M42 formed by combining G42 Healthcare with Mubadala Health; shareholders named are Mubadala Investment Company and G42.",
+    "s": "M42 brochure",
+    "u": "https://m42.ae/media/t1vhxuxt/m42-eng-brochure-_1q2026.pdf"
+  },
+  {
+    "f": "Cleveland Clinic (USA model)",
+    "t": "Cleveland Clinic Abu Dhabi / M42",
+    "c": "USA",
+    "k": "Partnership",
+    "e": "VERIFIED",
+    "d": "CCAD is part of M42 and an extension of the US Cleveland Clinic model of care. This is a care-model partnership \u2014 not stated as US equity ownership.",
+    "s": "Abu Dhabi Media Office",
+    "u": "https://www.mediaoffice.abudhabi/en/health/m42-appoints-hasan-jasem-al-nowais-as-chairman-of-board-of-directors-of-cleveland-clinic-abu-dhabi/"
+  },
+  {
+    "f": "Bupa Investments Overseas (UK group)",
+    "t": "Bupa Arabia",
+    "c": "UK",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Bupa Investments Overseas Limited controls 43.25% of Bupa Arabia; Nazer Group 7.3%; no other holder above 5.005% (company FAQ).",
+    "s": "Bupa Arabia investor FAQ",
+    "u": "https://www.bupa.com.sa/en/IR/FAQs"
+  },
+  {
+    "f": "GOSI (Saudi state pension)",
+    "t": "Tawuniya",
+    "c": "Saudi Arabia",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "GOSI held 25.86% per Tawuniya's 2024 annual report as reported secondarily; rest largely public float. Treat % as dated, recheck before quoting.",
+    "s": "WCRC summary of 2024 annual report",
+    "u": "https://www.wcrcint.com/mena-most-powerful-brands-2026/tawuniya/"
+  },
+  {
+    "f": "PIF (Saudi sovereign fund)",
+    "t": "Saudi Re",
+    "c": "Saudi Arabia",
+    "k": "Reinsurance",
+    "e": "VERIFIED",
+    "d": "PIF acquired 23.08% of Saudi Re via capital increase, completed 1 Jan 2025, positioning it as national reinsurer.",
+    "s": "Saudi Re",
+    "u": "https://saudire.net/the-completion-of-pif-transaction/"
+  },
+  {
+    "f": "Tawuniya",
+    "t": "Riyadh Re",
+    "c": "Saudi Arabia",
+    "k": "Reinsurance",
+    "e": "VERIFIED",
+    "d": "Tawuniya established Riyadh Re as a wholly owned reinsurer (SAR 550m capital) as mandatory domestic cession rose to 30% in 2025 \u2014 risk being pulled onshore.",
+    "s": "Insurance Business / S&P summary",
+    "u": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/sandp-upgrades-saudi-re-outlook-as-mandatory-cessions-drive-accelerated-growth-558110.aspx"
+  },
+  {
+    "f": "PIF",
+    "t": "NUPCO + Lifera",
+    "c": "Saudi Arabia",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "NUPCO is fully owned by PIF; Lifera is a PIF portfolio biopharmaceutical manufacturer. Capital upstream of insurers: procurement and pharma supply.",
+    "s": "PIF portfolio",
+    "u": "https://www.pif.gov.sa/en/our-investments/our-portfolio/the-national-unified-procurement-company/"
+  },
+  {
+    "f": "Cigna Group (US roots)",
+    "t": "Cigna Insurance Saudi Arabia",
+    "c": "USA",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Part of The Cigna Group; in 2023 first international health insurer to receive a Saudi branch licence.",
+    "s": "Cigna Middle East",
+    "u": "https://www.cigna-me.com/en/about-cigna-sa"
+  },
+  {
+    "f": "Cigna Group",
+    "t": "NAS Neuron (UAE TPA)",
+    "c": "USA",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Cigna led acquisition of a stake in NAS Neuron Health Services, a leading UAE TPA. Stake % not disclosed in sources checked \u2014 do not quote a figure.",
+    "s": "Cigna Group leadership bio",
+    "u": "https://www.thecignagroup.com/our-leaders/leadership-team/jason-sadler"
+  },
+  {
+    "f": "Allianz Partners (Germany)",
+    "t": "Nextcare (UAE/GCC TPA)",
+    "c": "UAE",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "Nextcare is an Allianz Partners company operating across GCC/MEA. A reminder the map's five centres are a starting hypothesis \u2014 German capital runs a major GCC claims administrator.",
+    "s": "Middle East Insurance Review awards",
+    "u": "https://meinsurancereview.com/meirawards2026"
+  },
+  {
+    "f": "Munich Re (Germany)",
+    "t": "MedNet (UAE/MENA TPA)",
+    "c": "UAE",
+    "k": "Ownership",
+    "e": "VERIFIED",
+    "d": "MedNet is a fully owned Munich Re subsidiary and MENA managed-care/TPA provider, member of the group since 1997.",
+    "s": "Zawya / MedNet release",
+    "u": "https://www.zawya.com/en/press-release/people-in-the-news/daniel-whitehead-appointed-as-ceo-for-mednet-group-mena-to-lead-strategic-growth-and-innovation-t6wuvk9q"
+  },
+  {
+    "f": "Lloyd's of London (UK)",
+    "t": "Lloyd's Asia \u2014 Singapore",
+    "c": "Singapore",
+    "k": "Reinsurance",
+    "e": "VERIFIED",
+    "d": "Singapore is Lloyd's largest hub outside London. Caveat: a 2019 Lloyd's bulletin said Accident & Health was not then permitted under the Lloyd's Asia Scheme \u2014 recheck current permitted classes before claiming health capacity.",
+    "s": "Straits Times; Lloyd's bulletin Y5268",
+    "u": "https://assets.lloyds.com/media/346bc795-c7bb-4db7-ae97-c82b82ad5d35/Y5268.pdf"
+  },
+  {
+    "f": "Singapore market",
+    "t": "Regional reinsurance capacity",
+    "c": "Singapore",
+    "k": "Reinsurance",
+    "e": "VERIFIED",
+    "d": "MAS reported Singapore life, general and reinsurance premiums reached about S$78bn at end-2024, growing >8%/yr 2019\u20132024.",
+    "s": "Asia Insurance Review (SIRC 2025, MAS keynote)",
+    "u": "https://www.asiainsurancereview.com/Archives/Conference-Dailies/SIRC/SIRC2025/Day2"
+  },
+  {
+    "f": "London + Singapore capacity",
+    "t": "GCC health risk",
+    "c": "UK",
+    "k": "Reinsurance",
+    "e": "INFERRED",
+    "d": "Hypothesis only: specialty and excess health risk from GCC payers is likely placed partly through London/Singapore reinsurance channels. No treaty-level evidence in this dataset \u2014 this is the next research question, not a finding.",
+    "s": "Analyst inference \u2014 no source",
+    "u": ""
+  },
+  {
+    "f": "Capital ownership",
+    "t": "Member access / claims outcomes",
+    "c": "UAE",
+    "k": "Partnership",
+    "e": "INFERRED",
+    "d": "Unproven: ownership links are easy to draw but do not by themselves prove any effect on coverage, claims decisions or health outcomes. The Observatory must test this second step.",
+    "s": "Analyst inference \u2014 no source",
+    "u": ""
+  }
+]
